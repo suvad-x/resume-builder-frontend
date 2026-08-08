@@ -90,7 +90,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-inner">
         <Link to="/" className="navbar-brand">
-          <span className="navbar-mark">R/</span>
+          <span className="navbar-mark">R</span>
           <span className="navbar-brand-text">Resume Builder</span>
         </Link>
 
